@@ -1,0 +1,4 @@
+protocol,tcp_state,endpoint_a_ip,endpoint_a_port,endpoint_b_ip,endpoint_b_port,a_to_b_packets,a_to_b_captured_bytes,a_to_b_wire_bytes,b_to_a_packets,b_to_a_captured_bytes,b_to_a_wire_bytes,first_seen_seconds,first_seen_microseconds,last_seen_seconds,last_seen_microseconds
+6,closed,192.0.2.51,49402,198.51.100.20,443,9367,8430551,8430551,4613,4152361,4152361,1796618503,250,1796618520,250
+17,not-applicable,192.0.2.52,49403,198.51.100.21,53,521,469000,469000,256,231000,231000,1796618588,251,1796618590,251
+1,not-applicable,192.0.2.53,0,198.51.100.22,0,3,3216,3216,1,1584,1584,1796618649,252,1796618650,252

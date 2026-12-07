@@ -1,0 +1,6 @@
+.venv/
+node_modules/
+dist/
+instance/
+__pycache__/
+.pages-data/
